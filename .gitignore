@@ -1,3 +1,7 @@
+# aoc specific
+.env
+input/
+
 target/
 .idea/
 .bsp/
